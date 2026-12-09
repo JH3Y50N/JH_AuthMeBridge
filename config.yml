@@ -1,4 +1,5 @@
 # Login and Registration Servers, players can enter these servers without being logged in
+# Only include servers here that have AuthMe installed
 Lobbyes:
 - Lobby
 
@@ -16,3 +17,22 @@ NeedLoginServerChange: true
 # Trying to change server "NPC, Command, and others" without being logged in
 KickMessageNeedLogged: "&cYou must be logged in to enter this server"
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Detailed debugging in the BungeeCord and Spigot console.
+# Set to true while diagnosing logins; change back to false afterwards.
+# Do not log passwords or the content typed into commands.
+Debug: false
